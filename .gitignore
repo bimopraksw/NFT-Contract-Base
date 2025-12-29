@@ -1,0 +1,28 @@
+# NFT Contract Generator - Deployment Files
+# Add these lines to your .gitignore
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Keep example files
+!.env.example
+
+# Deployment artifacts with sensitive data
+deployments/*.json
+
+# Hardhat artifacts
+cache/
+artifacts/
+
+# TypeChain generated files
+typechain/
+typechain-types/
+
+# Coverage reports
+coverage/
+coverage.json
+
+# Node modules
+node_modules/
